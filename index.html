@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pasindu Maduwantha — Full-Stack, DevSecOps &amp; AI Engineer</title>
+  <meta name="description" content="Portfolio of Pasindu Maduwantha — Full-Stack Software Engineer (Java, Spring Boot, Angular, React, Node.js), DevSecOps (Docker, Terraform, GCP/AWS, CI/CD), and Founder of TechBlueprint Lab." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body { background-color: #060913; color: #e2e8f0; }
+    .glass { background: rgba(15, 23, 42, 0.65); backdrop-filter: blur(12px); border: 1px solid rgba(148, 163, 184, 0.14); }
+    .glow-border:hover { border-color: rgba(56, 189, 248, 0.45); box-shadow: 0 0 28px -8px rgba(56, 189, 248, 0.25); }
+  </style>
+</head>
+<body class="antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 glass border-b border-slate-800/80">
+    <nav class="max-w-6xl mx-auto px-5 py-3.5 flex items-center justify-between">
+      <a href="#top" class="font-mono text-sm font-semibold tracking-tight text-white flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+        pasindu.dev
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#experience" class="hover:text-cyan-400 transition">Experience</a>
+        <a href="#skills" class="hover:text-cyan-400 transition">Stack</a>
+        <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+        <a href="#techblueprint" class="hover:text-cyan-400 transition">TechBlueprint Lab</a>
+        <a href="#education" class="hover:text-cyan-400 transition">Education</a>
+      </div>
+      <div class="flex items-center gap-2.5">
+        <a href="https://github.com/PasinduMaduwantha" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+          GitHub
+        </a>
+        <a href="#contact" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold transition">
+          Hire / Contact
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-5">
+
+    <!-- Hero -->
+    <section class="py-16 md:py-24 grid md:grid-cols-12 gap-10 items-center">
+      <div class="md:col-span-8 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono bg-cyan-500/10 text-cyan-300 border border-cyan-500/25">
+          <span>Colombo, Sri Lanka</span>
+          <span class="text-slate-500">•</span>
+          <span>3+ Years Experience</span>
+          <span class="text-slate-500">•</span>
+          <span class="text-emerald-300">Open to Full-Time Roles</span>
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1]">
+          Pasindu Maduwantha
+        </h1>
+        <p class="text-xl md:text-2xl font-medium text-cyan-300">
+          Full-Stack Software Engineer · DevSecOps &amp; AI Builder
+        </p>
+        <p class="text-slate-300 text-base md:text-lg leading-relaxed max-w-2xl">
+          I design, modernize, and ship scalable enterprise web applications, RESTful microservices, CI/CD &amp; Terraform cloud pipelines, and practical AI/IoT systems—spanning <span class="text-white font-medium">Java / Spring Boot</span>, <span class="text-white font-medium">React / Next.js / Angular</span>, <span class="text-white font-medium">Oracle &amp; PostgreSQL</span>, and <span class="text-white font-medium">GCP / AWS</span>.
+        </p>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#projects" class="px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition">
+            Explore Projects
+          </a>
+          <a href="https://github.com/techblueprint-lab" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl glass hover:border-cyan-400/50 text-white font-medium text-sm transition">
+            TechBlueprint Lab ↗
+          </a>
+          <button onclick="copyEmail()" id="copyEmailBtn" class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-mono text-xs transition">
+            apmaduwantha@gmail.com (Copy)
+          </button>
+        </div>
+      </div>
+
+      <div class="md:col-span-4">
+        <div class="glass rounded-2xl p-6 space-y-4 border border-slate-800">
+          <div class="flex items-center gap-4">
+            <img src="https://github.com/PasinduMaduwantha.png" alt="Pasindu Maduwantha" class="w-16 h-16 rounded-2xl border border-cyan-500/40 object-cover" />
+            <div>
+              <div class="font-semibold text-white">B.Sc. Eng. (Hons)</div>
+              <div class="text-xs text-slate-400">Computer Engineering · USJ</div>
+              <div class="text-xs font-mono text-emerald-400 mt-0.5">GPA 3.52 / 4.0</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3 pt-2 text-center">
+            <div class="bg-slate-900/80 rounded-xl p-3 border border-slate-800">
+              <div class="text-2xl font-bold text-white">3+</div>
+              <div class="text-[11px] text-slate-400">Years Production</div>
+            </div>
+            <div class="bg-slate-900/80 rounded-xl p-3 border border-slate-800">
+              <div class="text-2xl font-bold text-cyan-400">40+</div>
+              <div class="text-[11px] text-slate-400">GitHub Repos</div>
+            </div>
+          </div>
+          <div class="text-xs text-slate-400 font-mono pt-1">
+            Creator @ <a href="https://github.com/techblueprint-lab" target="_blank" rel="noopener" class="text-cyan-300 hover:underline">techblueprint-lab</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="py-14 border-t border-slate-800/80">
+      <div class="flex items-end justify-between mb-8">
+        <div>
+          <p class="font-mono text-xs text-cyan-400 uppercase tracking-wider">Career Timeline</p>
+          <h2 class="text-2xl md:text-3xl font-bold text-white mt-1">Work Experience</h2>
+        </div>
+      </div>
+
+      <div class="space-y-5">
+        <article class="glass glow-border rounded-2xl p-6 transition">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-1 mb-3">
+            <div>
+              <h3 class="text-lg font-bold text-white">Software Engineer (Full Stack)</h3>
+              <p class="text-sm text-cyan-300 font-medium">Strategic Partnership Solutions · Colombo</p>
+            </div>
+            <span class="font-mono text-xs text-slate-400 bg-slate-900 px-3 py-1 rounded-full border border-slate-800 w-fit">Nov 2025 – Oct 2026</span>
+          </div>
+          <ul class="text-sm text-slate-300 space-y-1.5 list-disc list-inside">
+            <li>Owned end-to-end enhancements, maintenance, and production support for 2 revenue-generating enterprise systems built on <span class="text-white">Java EE / Jakarta EE</span> and <span class="text-white">Oracle Database</span>.</li>
+            <li>Led platform modernization from <span class="text-white">Java EE 8 → Jakarta EE</span> and <span class="text-white">JDK 8 → JDK 17</span> while preserving production stability.</li>
+            <li>Built a <span class="text-white">Spring Batch</span> chunk-oriented ETL pipeline to stream, sanitize, and export large datasets into size-limited CSV/Excel reports.</li>
+            <li>Executed <span class="text-white">MySQL-to-Oracle</span> database migrations and hardened <span class="text-white">Nginx</span> SSL/TLS reverse proxies across multi-node Linux application servers.</li>
+          </ul>
+        </article>
+
+        <article class="glass glow-border rounded-2xl p-6 transition">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-1 mb-3">
+            <div>
+              <h3 class="text-lg font-bold text-white">Associate Software Engineer (Full Stack)</h3>
+              <p class="text-sm text-cyan-300 font-medium">Strategic Partnership Solutions · Colombo</p>
+            </div>
+            <span class="font-mono text-xs text-slate-400 bg-slate-900 px-3 py-1 rounded-full border border-slate-800 w-fit">Sep 2024 – Nov 2025</span>
+          </div>
+          <ul class="text-sm text-slate-300 space-y-1.5 list-disc list-inside">
+            <li>Developed BPMN-based enterprise workflow applications using <span class="text-white">Spring Boot microservices, Spring MVC, Spring Data, Spring Cloud</span>, and <span class="text-white">React.js / TypeScript</span>.</li>
+            <li>Built administration dashboards, workflow management UIs, reporting modules, and automated ETL data migration services.</li>
+          </ul>
+        </article>
+
+        <div class="grid md:grid-cols-2 gap-5">
+          <article class="glass glow-border rounded-2xl p-6 transition">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="text-base font-bold text-white">AI Workflow Automation Engineer</h3>
+              <span class="font-mono text-[11px] text-emerald-300 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/30">2026 – Present</span>
+            </div>
+            <p class="text-xs text-cyan-300 mb-2">Agent Runtime · Part-time</p>
+            <p class="text-sm text-slate-300">Integrating backend REST APIs, tool orchestration, and LLM-driven automation pipelines.</p>
+          </article>
+
+          <article class="glass glow-border rounded-2xl p-6 transition">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="text-base font-bold text-white">Software Engineer (Full Stack)</h3>
+              <span class="font-mono text-[11px] text-slate-400 bg-slate-900 px-2.5 py-0.5 rounded-full border border-slate-800">Feb – Aug 2024</span>
+            </div>
+            <p class="text-xs text-cyan-300 mb-2">Donext Private Limited · Part-time</p>
+            <p class="text-sm text-slate-300">Developed and optimized an online travel platform using the <span class="text-white">MERN stack</span> and <span class="text-white">Next.js</span>, resolving frontend &amp; backend bottlenecks.</p>
+          </article>
+
+          <article class="glass glow-border rounded-2xl p-6 transition">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="text-base font-bold text-white">Software Developer (Freelancing)</h3>
+              <span class="font-mono text-[11px] text-emerald-300 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/30">2024 – Present</span>
+            </div>
+            <p class="text-xs text-cyan-300 mb-2">Independent · Part-time</p>
+            <p class="text-sm text-slate-300">Full-stack apps with <span class="text-white">Spring Boot, FastAPI, React, Next.js</span>, native Android (<span class="text-white">Java/Kotlin</span>), and Scikit-learn ML solutions.</p>
+          </article>
+
+          <article class="glass glow-border rounded-2xl p-6 transition">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="text-base font-bold text-white">Software Engineer Intern</h3>
+              <span class="font-mono text-[11px] text-slate-400 bg-slate-900 px-2.5 py-0.5 rounded-full border border-slate-800">Feb – Aug 2023</span>
+            </div>
+            <p class="text-xs text-cyan-300 mb-2">Epic Lanka Private Limited · Colombo</p>
+            <p class="text-sm text-slate-300">Resolved client-reported production defects and implemented secure form validation using regex and <span class="text-white">Angular</span> directives.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-14 border-t border-slate-800/80">
+      <p class="font-mono text-xs text-cyan-400 uppercase tracking-wider">Technical Arsenal</p>
+      <h2 class="text-2xl md:text-3xl font-bold text-white mt-1 mb-8">Core Stack &amp; Capabilities</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 text-sm">
+        <div class="glass rounded-2xl p-5">
+          <h3 class="font-semibold text-white mb-2">Backend &amp; Security</h3>
+          <p class="text-slate-300 leading-relaxed">Java (JDK 8/17), Spring Boot, Spring Security (JWT/RBAC), Spring MVC, Spring Data, Spring Cloud, Spring Batch, Jakarta EE, Node.js, Python (FastAPI), REST, Kafka/JMS</p>
+        </div>
+        <div class="glass rounded-2xl p-5">
+          <h3 class="font-semibold text-white mb-2">Frontend</h3>
+          <p class="text-slate-300 leading-relaxed">React.js, Next.js, TypeScript, Angular, Redux, Zustand, TanStack Query, Tailwind CSS, Material UI, HTML5/CSS3</p>
+        </div>
+        <div class="glass rounded-2xl p-5">
+          <h3 class="font-semibold text-white mb-2">Databases</h3>
+          <p class="text-slate-300 leading-relaxed">Oracle Database, PostgreSQL, MySQL, Microsoft SQL Server, MongoDB, Schema Migration &amp; Query Optimization</p>
+        </div>
+        <div class="glass rounded-2xl p-5">
+          <h3 class="font-semibold text-white mb-2">Cloud, DevSecOps &amp; Infra</h3>
+          <p class="text-slate-300 leading-relaxed">Docker, Terraform, GitHub Actions, Jenkins, Trivy CVE Scanning, AWS, GCP (Cloud Run, Secret Manager, Artifact Registry), Linux, Nginx (SSL/TLS), Git, JBoss/WildFly</p>
+        </div>
+        <div class="glass rounded-2xl p-5">
+          <h3 class="font-semibold text-white mb-2">AI, ML &amp; IoT</h3>
+          <p class="text-slate-300 leading-relaxed">Scikit-learn, Hugging Face, NLP, LLM APIs (Gemini/Claude), Prompt Engineering, ETL Pipelines, Arduino / ESP32, Raspberry Pi Edge AI</p>
+        </div>
+        <div class="glass rounded-2xl p-5">
+          <h3 class="font-semibold text-white mb-2">Engineering Practices</h3>
+          <p class="text-slate-300 leading-relaxed">Microservices, Design Patterns, SOLID, BPMN Workflows, Root-Cause Analysis, Agile/Scrum, Technical Communication</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TechBlueprint Lab Spotlight -->
+    <section id="techblueprint" class="py-14 border-t border-slate-800/80">
+      <div class="glass rounded-2xl p-6 md:p-8 border border-cyan-500/25 bg-gradient-to-br from-slate-900/90 via-slate-900/60 to-cyan-950/30">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+          <div>
+            <span class="font-mono text-xs text-cyan-300 uppercase tracking-wider">Open-Source Organization &amp; Technical Media</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-white mt-1">TechBlueprint Lab (<a href="https://github.com/techblueprint-lab" target="_blank" rel="noopener" class="text-cyan-300 hover:underline">@techblueprint-lab</a>)</h2>
+            <p class="text-sm text-slate-300 mt-2 max-w-3xl">
+              Practical engineering blueprints covering Machine Learning/AI, Arduino/ESP32 firmware, Raspberry Pi Edge AI, and monthly full-stack + hardware capstones—paired with educational technical content.
+            </p>
+          </div>
+          <a href="https://github.com/techblueprint-lab" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm w-fit shrink-0 transition">
+            Visit Org on GitHub ↗
+          </a>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <a href="https://github.com/techblueprint-lab/ml-blueprints" target="_blank" rel="noopener" class="bg-slate-950/70 hover:border-cyan-400/50 border border-slate-800 rounded-xl p-4 transition block">
+            <div class="flex items-center justify-between text-xs font-mono text-cyan-300 mb-1.5"><span>ml-blueprints</span><span>Python</span></div>
+            <p class="text-xs text-slate-300">Daily practical Machine Learning &amp; AI blueprints with real datasets and clean Python code.</p>
+          </a>
+          <a href="https://github.com/techblueprint-lab/arduino-blueprints" target="_blank" rel="noopener" class="bg-slate-950/70 hover:border-cyan-400/50 border border-slate-800 rounded-xl p-4 transition block">
+            <div class="flex items-center justify-between text-xs font-mono text-amber-300 mb-1.5"><span>arduino-blueprints</span><span>C++ / .ino</span></div>
+            <p class="text-xs text-slate-300">Arduino &amp; ESP32 prototyping blueprints with firmware, parts lists, and wiring diagrams.</p>
+          </a>
+          <a href="https://github.com/techblueprint-lab/raspberry-pi-blueprints" target="_blank" rel="noopener" class="bg-slate-950/70 hover:border-cyan-400/50 border border-slate-800 rounded-xl p-4 transition block">
+            <div class="flex items-center justify-between text-xs font-mono text-emerald-300 mb-1.5"><span>raspberry-pi-blueprints</span><span>Python / Edge</span></div>
+            <p class="text-xs text-slate-300">Raspberry Pi &amp; Dev Board blueprints, Edge AI demos, and GPIO automation.</p>
+          </a>
+          <a href="https://github.com/techblueprint-lab/monthly-capstones" target="_blank" rel="noopener" class="bg-slate-950/70 hover:border-cyan-400/50 border border-slate-800 rounded-xl p-4 transition block">
+            <div class="flex items-center justify-between text-xs font-mono text-purple-300 mb-1.5"><span>monthly-capstones</span><span>Full-Stack + IoT</span></div>
+            <p class="text-xs text-slate-300">End-to-end showcase projects combining Machine Learning, web dashboards, and IoT hardware.</p>
+          </a>
+          <a href="https://github.com/techblueprint-lab/techblueprint-lab.github.io" target="_blank" rel="noopener" class="bg-slate-950/70 hover:border-cyan-400/50 border border-slate-800 rounded-xl p-4 transition block">
+            <div class="flex items-center justify-between text-xs font-mono text-sky-300 mb-1.5"><span>techblueprint-lab.github.io</span><span>HTML / Guide</span></div>
+            <p class="text-xs text-slate-300">Interactive Machine Learning Models &amp; Model Selection Framework Guide.</p>
+          </a>
+          <a href="https://github.com/PasinduMaduwantha/techblueprint-projects" target="_blank" rel="noopener" class="bg-slate-950/70 hover:border-cyan-400/50 border border-slate-800 rounded-xl p-4 transition block">
+            <div class="flex items-center justify-between text-xs font-mono text-pink-300 mb-1.5"><span>techblueprint-projects</span><span>Python / Monorepo</span></div>
+            <p class="text-xs text-slate-300">Personal TechBlueprint showcase hub linking ML/AI, ESP32, Raspberry Pi, and Capstone builds.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="py-14 border-t border-slate-800/80">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="font-mono text-xs text-cyan-400 uppercase tracking-wider">Selected Work</p>
+          <h2 class="text-2xl md:text-3xl font-bold text-white mt-1">Featured Projects</h2>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs" id="filterBtns">
+          <button onclick="filterProjects('all', this)" class="filter-btn px-3 py-1.5 rounded-lg bg-cyan-500 text-slate-950 font-semibold">All</button>
+          <button onclick="filterProjects('devops', this)" class="filter-btn px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-600">Full-Stack &amp; DevSecOps</button>
+          <button onclick="filterProjects('ai', this)" class="filter-btn px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-600">AI / ML &amp; Data</button>
+          <button onclick="filterProjects('web', this)" class="filter-btn px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-600">Web &amp; Mobile</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="projectGrid">
+        <article data-cat="devops" class="project-card glass glow-border rounded-2xl p-6 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-emerald-300 mb-2">
+              <span>DevSecOps · GCP</span><span>Java 17 · Terraform</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Utech DevSecOps Pilot</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">Spring Boot 4 + Spring Security 6 stateless JWT &amp; RBAC service with non-root multi-stage Docker, Trivy CVE gate in GitHub Actions, keyless OIDC, and Terraform GCP Cloud Run + Secret Manager.</p>
+          </div>
+          <a href="https://github.com/PasinduMaduwantha/utech-devsecops-pilot" target="_blank" rel="noopener" class="text-xs font-mono text-cyan-300 hover:underline">View Repository ↗</a>
+        </article>
+
+        <article data-cat="devops" class="project-card glass glow-border rounded-2xl p-6 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-cyan-300 mb-2">
+              <span>Microservices</span><span>Spring Boot · React</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">AeroExpress Reservation Platform</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">Distributed airline reservation microservices using Java Spring Boot, Eureka Server, PostgreSQL, MongoDB, JWT authentication, and React (TanStack Query, Material UI).</p>
+          </div>
+          <a href="https://github.com/PasinduMaduwantha/springmicroservice" target="_blank" rel="noopener" class="text-xs font-mono text-cyan-300 hover:underline">View Repository ↗</a>
+        </article>
+
+        <article data-cat="devops" class="project-card glass glow-border rounded-2xl p-6 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-amber-300 mb-2">
+              <span>Event-Driven</span><span>Java · Apache Kafka</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Kafka Cab Booking System</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">Event-driven microservice demonstration using Apache Kafka topics, producers, and consumers for asynchronous ride-booking workflows.</p>
+          </div>
+          <a href="https://github.com/PasinduMaduwantha/kafka-demo-cab-booking-sys" target="_blank" rel="noopener" class="text-xs font-mono text-cyan-300 hover:underline">View Repository ↗</a>
+        </article>
+
+        <article data-cat="ai" class="project-card glass glow-border rounded-2xl p-6 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-purple-300 mb-2">
+              <span>Final Year Project</span><span>Python · FastAPI · NLP</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Audio-to-Visual Weather Sign System</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">Accessibility platform converting weather news broadcasts into visual sign-language output (HamNoSys/SiGML) and generated weather visuals via FastAPI &amp; Hugging Face.</p>
+          </div>
+          <a href="https://github.com/PasinduMaduwantha/audio-to-visual-feedback-converter-for-weather-news" target="_blank" rel="noopener" class="text-xs font-mono text-cyan-300 hover:underline">View Repository ↗</a>
+        </article>
+
+        <article data-cat="ai" class="project-card glass glow-border rounded-2xl p-6 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-purple-300 mb-2">
+              <span>GenAI Pipeline</span><span>Python · Gemini · Claude</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">AI Video Generation &amp; Dubbing</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">Full-stack AI video synthesis web app supporting multi-minute dubbed video generation and image-to-video workflows with async media rendering pipelines.</p>
+          </div>
+          <span class="text-xs font-mono text-slate-400">Ongoing (2026)</span>
+        </article>
+
+        <article data-cat="web" class="project-card glass glow-border rounded-2xl p-6 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-sky-300 mb-2">
+              <span>Frontend Prototype</span><span>React · TypeScript · Vite</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Lanka Stayz</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">Sri Lankan accommodation discovery and booking-request prototype featuring comparison tools and a host studio demo.</p>
+          </div>
+          <a href="https://github.com/PasinduMaduwantha/lanka-stayz" target="_blank" rel="noopener" class="text-xs font-mono text-cyan-300 hover:underline">View Repository ↗</a>
+        </article>
+
+        <article data-cat="web" class="project-card glass glow-border rounded-2xl p-6 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-sky-300 mb-2">
+              <span>Full-Stack MERN</span><span>MongoDB · Express · React</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Travel Companion</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">Full-stack MERN trip planning platform featuring destination discovery, map-based navigation, accommodation booking, and trip reminders.</p>
+          </div>
+          <a href="https://github.com/PasinduMaduwantha/Travel-Companion" target="_blank" rel="noopener" class="text-xs font-mono text-cyan-300 hover:underline">View Repository ↗</a>
+        </article>
+
+        <article data-cat="web" class="project-card glass glow-border rounded-2xl p-6 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-sky-300 mb-2">
+              <span>Mobile / Cross-Platform</span><span>Flutter · Dart</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">SpendWise App</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">Personal finance and expense-tracking mobile application built with Flutter and Dart.</p>
+          </div>
+          <a href="https://github.com/PasinduMaduwantha/spendwise-app" target="_blank" rel="noopener" class="text-xs font-mono text-cyan-300 hover:underline">View Repository ↗</a>
+        </article>
+
+        <article data-cat="ai" class="project-card glass glow-border rounded-2xl p-6 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono text-purple-300 mb-2">
+              <span>Predictive Analytics</span><span>Python · Scikit-learn</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Beyond the Luck — Race Analytics</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">Applied Python data mining, feature engineering, classification, and regression models to historical horse-racing datasets.</p>
+          </div>
+          <a href="https://github.com/PasinduMaduwantha/HorseRacePrediction" target="_blank" rel="noopener" class="text-xs font-mono text-cyan-300 hover:underline">View Repository ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education, Certs & Leadership -->
+    <section id="education" class="py-14 border-t border-slate-800/80 grid md:grid-cols-2 gap-8">
+      <div>
+        <p class="font-mono text-xs text-cyan-400 uppercase tracking-wider">Academic Background</p>
+        <h2 class="text-2xl font-bold text-white mt-1 mb-5">Education &amp; Certifications</h2>
+        <div class="space-y-4">
+          <div class="glass rounded-2xl p-5">
+            <h3 class="font-bold text-white">B.Sc. Eng. (Hons) in Computer Engineering</h3>
+            <p class="text-sm text-cyan-300">University of Sri Jayewardenepura · 2020 – 2024</p>
+            <p class="text-xs text-slate-400 mt-1">Minor in Data Management · Second Class Upper Division (GPA 3.52/4.0)</p>
+          </div>
+          <div class="glass rounded-2xl p-5">
+            <h3 class="font-bold text-white">CMJD (Comprehensive Master Java Developer)</h3>
+            <p class="text-sm text-cyan-300">IJSE (Institute of Java and Software Engineering) · 2019 – 2020</p>
+          </div>
+          <div class="glass rounded-2xl p-5 text-xs text-slate-300 space-y-1.5">
+            <div class="font-semibold text-white text-sm mb-2">Selected Certificates</div>
+            <p>• AWS Technical Essentials (AWS)</p>
+            <p>• Supervised Machine Learning &amp; Neural Networks / Deep Learning (Coursera)</p>
+            <p>• Feature Engineering for NLP in Python (DataCamp)</p>
+            <p>• Intro &amp; Intermediate ML / Deep Learning (Kaggle)</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="font-mono text-xs text-cyan-400 uppercase tracking-wider">Community &amp; Leadership</p>
+        <h2 class="text-2xl font-bold text-white mt-1 mb-5">Extracurricular &amp; Impact</h2>
+        <div class="glass rounded-2xl p-6 space-y-4 text-sm text-slate-300">
+          <div>
+            <h3 class="font-semibold text-white">Technical Content Creator — Tech Blue Print</h3>
+            <p class="text-xs text-slate-400 mt-0.5">2026 – Present · YouTube / Social Media</p>
+            <p class="mt-1">Producing educational digital media on Machine Learning, software engineering, and AI tools.</p>
+          </div>
+          <div class="border-t border-slate-800 pt-3">
+            <h3 class="font-semibold text-white">Member — Ralph Toastmasters Club</h3>
+            <p class="text-xs text-slate-400 mt-0.5">Aug 2026 – Present</p>
+            <p class="mt-1">Strengthening technical communication, public speaking, and leadership skills.</p>
+          </div>
+          <div class="border-t border-slate-800 pt-3">
+            <h3 class="font-semibold text-white">University Leadership (USJ)</h3>
+            <p class="mt-1 text-xs text-slate-300">Executive Committee Member — IESL Student Chapter (2023–2024) · Program Committee Member — IEEE Student Branch (2021–2022) · Member — Capital Racing Team</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Footer -->
+    <footer id="contact" class="py-14 border-t border-slate-800/80 text-center space-y-4">
+      <h2 class="text-2xl md:text-3xl font-bold text-white">Let's Build Something Reliable</h2>
+      <p class="text-sm text-slate-400 max-w-xl mx-auto">
+        Immediately available for Full-Stack Software Engineering, DevSecOps, and AI Workflow roles.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3 pt-2">
+        <a href="mailto:apmaduwantha@gmail.com" class="px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition">
+          Email Me
+        </a>
+        <a href="https://github.com/PasinduMaduwantha" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl glass hover:border-cyan-400/50 text-white text-sm transition">
+          GitHub (@PasinduMaduwantha)
+        </a>
+        <a href="https://github.com/techblueprint-lab" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl glass hover:border-cyan-400/50 text-white text-sm transition">
+          TechBlueprint Lab
+        </a>
+      </div>
+      <p class="text-xs text-slate-500 pt-6 font-mono">
+        +94 77 557 0101 · Colombo, Sri Lanka · Built &amp; hosted on GitHub Pages
+      </p>
+    </footer>
+
+  </main>
+
+  <script>
+    function filterProjects(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.className = 'filter-btn px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-600';
+      });
+      btn.className = 'filter-btn px-3 py-1.5 rounded-lg bg-cyan-500 text-slate-950 font-semibold';
+
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.style.display = (category === 'all' || card.dataset.cat === category) ? 'flex' : 'none';
+      });
+    }
+
+    function copyEmail() {
+      navigator.clipboard.writeText('apmaduwantha@gmail.com');
+      const btn = document.getElementById('copyEmailBtn');
+      btn.textContent = 'Copied apmaduwantha@gmail.com!';
+      setTimeout(() => { btn.textContent = 'apmaduwantha@gmail.com (Copy)'; }, 2000);
+    }
+  </script>
+</body>
+</html>
